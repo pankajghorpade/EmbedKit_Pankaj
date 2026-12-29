@@ -193,7 +193,7 @@ static void feed_bytes(UARTParser *parser,
         else if (result == -1)
         {
             printf("t=%3ums   byte=0x%02X   -> "
-                   "CHECKSUM / INVALID LEN ERROR -- parser reset\n",
+                   "CHECKSUM ERROR -- parser reset\n",
                    (unsigned int)timestamps[i],
                    (unsigned int)bytes[i]);
         }
